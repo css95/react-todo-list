@@ -1,0 +1,27 @@
+.todo-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.todo-title {
+  margin: 0 0 4px;
+}
+
+.todo-title--done {
+  color: green;
+}
+
+.todo-title--pending {
+  color: black;
+}
+
+.todo-description {
+  margin: 0 0 8px;
+  color: #555;
+}
+
+.todo-item button {
+  margin-right: 8px;
+}
